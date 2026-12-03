@@ -72,7 +72,7 @@ spec:
         resources:
           requests:
             cpu: 100m
-            memory: 500Mi
+            memory: 1500Mi
           limits:
             memory: 4000Mi
         additionalScrapeConfigs:
